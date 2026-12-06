@@ -1,5 +1,7 @@
 # Chăm sóc khách hàng chuyên nghiệp
 
+> **English summary:** This repository is a practical Vietnamese guide to professional customer care for frontline support, sales, and service managers. The original collection contains 22 standalone customer-service scenarios, from first contact and sales support to complaints, escalation, and post-sale care. The new advanced collection adds ten in-depth chapters on customer journey mapping, SLA and triage, complex complaints and service recovery, QA and coaching, knowledge-base governance, omnichannel handoffs, voice of the customer and root-cause analysis, workload and capacity, escalation governance, and continuous service improvement. Each advanced chapter includes frameworks, step-by-step guidance, illustrative Vietnam-based examples, exercises with worked answers, pitfalls, and ready-to-use checklists or templates.
+
 Bộ tài liệu thực hành dành cho nhân viên chăm sóc khách hàng, bán hàng và quản lý dịch vụ. Mỗi kịch bản là một tệp Markdown độc lập, có mục tiêu, nguyên tắc xử lý, hội thoại mẫu tự biên soạn trên các kênh phổ biến, câu trả lời nên dùng và nên tránh, hành động tiếp theo cùng hướng dẫn ghi CRM và bảo vệ dữ liệu.
 
 > **Cách sử dụng:** Thay phần trong `[ngoặc vuông]` bằng dữ liệu đã xác minh; điều chỉnh xưng hô theo khách và thương hiệu. Đây là khung giao tiếp, không thay thế quy trình, hợp đồng hay chính sách đã phê duyệt. Không tự cam kết giá, tồn kho, thời hạn, hoàn tiền, bồi thường, ngoại lệ hoặc kết quả chưa được xác nhận.
@@ -70,3 +72,16 @@ Theo dõi đồng thời chất lượng và kết quả, không tối ưu một
 
 ## Kịch bản chi tiết
 Các kịch bản trong thư mục [`scenarios/`](scenarios/) được viết độc lập. Hãy chọn tình huống gần nhất, thay thông tin trong ngoặc vuông, kiểm tra chính sách hiện hành và cá nhân hóa tự nhiên; không đọc máy móc nguyên văn.
+
+## Advanced collection: ten chuyên đề vận hành nâng cao
+
+- [23. Lập bản đồ hành trình khách hàng cho vận hành chăm sóc](advanced/23-hanh-trinh-khach-hang-journey-mapping.md) — Khung as-is/to-be, điểm chạm và bằng chứng.
+- [24. Thiết kế SLA, triage và quản trị hàng đợi dịch vụ](advanced/24-sla-triage-va-quan-ly-hang-doi.md) — Định nghĩa đồng hồ, ưu tiên và kiểm soát tồn.
+- [25. Khiếu nại phức tạp và phục hồi dịch vụ có trách nhiệm](advanced/25-khieu-nai-phuc-tap-va-service-recovery.md) — Dòng thời gian, xử lý, khắc phục và học nguyên nhân.
+- [26. Rubric QA và coaching phát triển năng lực dịch vụ](advanced/26-qa-rubric-va-coaching.md) — Tiêu chí hành vi, hiệu chuẩn và coaching.
+- [27. Xây dựng và vận hành knowledge base đáng tin cậy](advanced/27-knowledge-base-quan-tri-tri-thuc.md) — Vòng đời tri thức, tìm kiếm và kiểm duyệt.
+- [28. Omnichannel và bàn giao liền mạch giữa các kênh](advanced/28-omnichannel-handoff-lien-kenh.md) — Gói ngữ cảnh, định danh và trách nhiệm nhận bàn giao.
+- [29. Voice of Customer và phân tích nguyên nhân gốc](advanced/29-voice-of-customer-root-cause.md) — Kết hợp phản hồi, taxonomy, RCA và thử nghiệm.
+- [30. Quản trị tải công việc, năng lực và phân bổ ca](advanced/30-tai-cong-viec-nang-luc-va-phan-bo.md) — Dự báo tải, năng lực theo kỹ năng và phương án quá tải.
+- [31. Quản trị escalation, quyền quyết định và sự cố dịch vụ](advanced/31-escalation-governance-va-quan-ly-su-co.md) — Trigger, ma trận quyền, incident và hậu kiểm.
+- [32. Hệ điều hành dịch vụ và cải tiến liên tục](advanced/32-he-dieu-hanh-dich-vu-va-cai-tien-lien-tuc.md) — Nối dữ liệu với thử nghiệm và nhịp điều hành.
